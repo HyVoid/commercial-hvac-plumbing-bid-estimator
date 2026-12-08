@@ -1,85 +1,89 @@
 # Commercial Plumbing & Mechanical Bid Estimating Excel Template & Project Tracking Toolkit
-<img width="1218" height="790" alt="image" src="https://github.com/user-attachments/assets/d958ab70-96c7-4ee4-acf8-d2ec0878f984" />
 
+<img width="1218" height="790" alt="Commercial Plumbing and Mechanical Bid Estimating Excel Workbook Overview" src="https://github.com/user-attachments/assets/d958ab70-96c7-4ee4-acf8-d2ec0878f984" />
 
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
-[![Platform: Browser + Excel](https://img.shields.io/badge/Platform-Browser%20%2B%20Excel-informational.svg)](#)
-[![Tool Type: Estimating + Tracking](https://img.shields.io/badge/Tool%20Type-Estimating%20%2B%20Tracking-success.svg)](#)
+[![Format: Excel Workbook + Browser Trial](https://img.shields.io/badge/Format-Excel%20Workbook%20%2B%20Browser%20Trial-informational.svg)](#browser-demo-vs-full-excel-workbook-at-a-glance)
+[![Tool Type: MEP Estimating + Bid Tracking](https://img.shields.io/badge/Tool%20Type-MEP%20Estimating%20%2B%20Bid%20Tracking-success.svg)](#what-it-helps-you-track)
 
-**A free, no-installation commercial plumbing estimating spreadsheet and mechanical contractor bid management template. Turn raw MEP (Mechanical, Electrical, Plumbing) quantity takeoff data into a transparent bid baseline, direct cost build-up, and construction project pipeline dashboard—without recurring software subscription fees.**
+**A structured commercial plumbing estimating spreadsheet and mechanical contractor bid management Excel workbook.** Built for MEP (Mechanical, Electrical, and Plumbing) estimators, commercial plumbing contractors, and preconstruction teams, this toolkit turns raw quantity takeoff data into a traceable direct cost build-up, governed commercial pricing baseline, and multi-project bid pipeline dashboard—offline in Excel, without recurring software subscriptions.
 
-<p><strong>No signup. No installation. Free in your browser.</strong></p>
+Unlike ad-hoc bid sheets where engineering quantities and pricing markups get tangled in the same cells, this workbook enforces a strict separation between **project takeoff facts**, **centralized commercial assumptions**, and **automated calculation outputs**.
 
-Try the browser version for free. If you need the fully unlocked Excel version for permanent job costing, you can buy it with a 30-day, no-questions-asked money-back guarantee.
-
-> 🌐 **[Test the Free HTML Plumbing Bid Estimator in Browser](https://hyvoid.github.io/commercial-plumbing-estimating/)** — Browser / HTML evaluation version
-> 
-> 📥 **[Download the Reusable MEP Estimating Excel Workbook](https://www.theseusworkshop.com/l/sbazzz?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=commercial-hvac-plumbing-estimating)** — Full offline project estimating template
+> **Try the workflow:** [Open the interactive browser trial experience](https://hyvoid.github.io/commercial-plumbing-estimating/) — Explore a representative commercial plumbing and mechanical estimating flow in your browser. This browser experience demonstrates how the estimating logic works; it does not include the full multi-tab Excel analysis, reusable trade libraries, or permanent bid-tracking workbook capabilities.
+>
+> **Use the full Excel workbench:** [Get the Commercial Plumbing & Mechanical Estimating Excel Workbook](https://www.theseusworkshop.com/l/sbazzz?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=commercial-hvac-plumbing-estimating) — Full offline `.xlsx` template for permanent job costing and multi-tender pipeline tracking, backed by a 30-day, no-questions-asked money-back guarantee.
 
 ---
 
-## How This Construction Estimating Tool Solves Bidding Pain Points
+## Browser Demo vs. Full Excel Workbook at a Glance
 
-Instead of scattering formulas across multiple tabs, this toolkit maps common estimating failures to automated solutions:
+This product provides one complete offline Excel estimating workbook alongside an interactive browser trial experience on GitHub Pages. The browser demo lets you step through a representative MEP cost build-up to evaluate the methodology before deciding whether the full Excel workbook fits your bidding workflow.
 
-| Pain Point | Solution | Description |
+| Capability / Component | Browser Demo (GitHub Pages Trial) | Full Excel Workbook (`.xlsx`) |
 |---|---|---|
-| Blind Bid Totals | Project-level bid cost build-up | Instantly trace direct material, direct labor, equipment/subcontract cost, overhead, contingency, markup, and the final bid value in one unbroken calculation chain. |
-| Disconnected Takeoffs | Engineering quantity exposure | Project ID, division/trade, MEP item description, unit, quantity, material rate, labor-hours-per-unit, and equipment rates remain permanently tied to the underlying takeoff spreadsheet. |
-| Outdated Labor Costs | Centralized labor cost assumptions | Standard HVAC and plumbing trade labor rates are maintained in a master table and automatically applied to the relevant takeoff divisions. |
-| Broken Pricing Formulas | Commercial pricing structure control | Overhead, contingency, and target markup are controlled from a single assumptions layer, preventing accidental formula overwrites. |
-| Lost Bid History | Bid pipeline visibility software | Track project status, submitted bids, awarded tender value, lost opportunities, and overall win-rate analytics across your entire construction portfolio. |
-| No Executive Overview | Management cost visibility dashboards | Selected-project summaries expose the exact financial health of the pipeline and the structural integrity of each commercial bid. |
+| **Best For** | Evaluating the estimating workflow and cost build-up logic in a browser | Permanent offline MEP bid estimating, commercial job costing, and multi-project tender tracking |
+| **Access & Commercial Terms** | Free interactive browser walkthrough; no signup or installation required | One-time purchase via Theseus Workshop (30-day money-back guarantee) |
+| **Offline Use & Data Handling** | Runs in browser; intended for synthetic/sample testing only (see [Privacy & Data Handling Notice](#privacy--data-handling-notice)) | Runs locally offline in Microsoft Excel; all project files stay on your own machine |
+| **Save & Reuse Across Tenders** | Limited to previewing a representative workflow; not designed for permanent job archiving | Full local file saving, project-level reuse, and ongoing tender portfolio management |
+| **Centralized Commercial Assumptions (`02_Assumptions`)** | Representative parameter preview | Full master control sheet for currency, overhead, target markup, contingency, standard trade labor rates, and equipment rates |
+| **Project Master & Takeoff Layer (`03_Project_Setup`, `04_Quantity_Takeoff`)** | Guided sample inputs | Structured project registry linked by `Project ID` to line-item MEP quantity takeoffs with automated trade-to-labor-rate lookup |
+| **Automated Calculation Engine (`05_Estimate_Engine`)** | Simplified web demonstration of the cost chain | Formula-only dynamic-array calculation layer (`MAP`, `LAMBDA`, `XLOOKUP`, `IF`) separating direct costs from overhead, contingency, and markup |
+| **Project Bid Summary (`06_Bid_Summary`)** | Illustrative cost summary | Automated project-level cost aggregation and commercial breakdown filtered by selected `Project ID` |
+| **Portfolio Bid Pipeline & Dashboard (`07_Bid_Tracker`, `08_Dashboard`)** | — | Multi-project bid status tracking (`Draft`, `Submitted`, `Won`, `Lost`, `Pending`), win-rate analytics, and management KPI dashboard |
+
+- **Explore the methodology first:** [Launch the Browser Trial Experience](https://hyvoid.github.io/commercial-plumbing-estimating/)
+- **Deploy on real tenders:** [Get the Full Excel Workbook](https://www.theseusworkshop.com/l/sbazzz?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=commercial-hvac-plumbing-estimating)
 
 ---
 
-## Who Needs This MEP Estimating & Bidding Template? (Roles & Scenarios)
+## What It Helps You Track
 
-This toolkit is explicitly structured for construction professionals who need reliable, offline-capable cost analysis:
+Instead of scattering manual rates and hardcoded formulas across disconnected tabs, the Excel workbook maps recurring mechanical and plumbing bidding pain points directly to governed calculations and decision views:
 
-- **Mechanical Estimators needing an HVAC Bidding Spreadsheet:** You need to price ductwork, RTUs, and piping without battling overly complex, bloated software. This template separates your takeoff quantities from your commercial markup rates.
-- **Commercial Plumbing Contractors searching for a Plumbing Takeoff Template:** You need to instantly apply standard trade labor rates to thousands of linear feet of copper or PVC pipe. Enter the takeoff once, and let the centralized assumption engine calculate the direct costs.
-- **Construction Project Managers looking for Bid Tracker Software:** You are managing multiple tenders and need a portfolio-level view. Use the dashboard to track which bids are in draft, pending, won, or lost, calculating your aggregate win rate automatically.
-- **Preconstruction Managers requiring an MEP Cost Database:** You need a reproducible estimating workflow where material facts and commercial assumptions (like overhead and contingency) are not dangerously mixed in the same cell.
-
----
-
-## Quick Start Workflow: How to Estimate and Track Mechanical Bids
-
-Follow these steps to generate a transparent bid baseline.
-
-### Step 1: Set the Commercial Assumptions (Define Your Margins)
-**Action:** Open the `02_Assumptions` tab to lock in your global commercial parameters.
-Maintain the parameters that control the estimating model centrally. Typical controls include Currency Symbol, Overhead Rate, Target Markup, Contingency Rate, Standard Trade Labor Rates, and Standard Equipment Rates. *Never type these repeatedly into individual calculation formulas.*
-
-### Step 2: Create the Project Record (Log Construction Bid Details)
-**Action:** Open `03_Project_Setup` to generate the primary project identifier.
-Enter the Project ID, Project Name, Client Name, Bid Date, Lead Estimator, and Bid Status. This **Project ID** acts as the database key linking your commercial data directly to your quantity takeoff.
-
-### Step 3: Enter the Quantity Takeoff (Input Piping & Ductwork Quantities)
-**Action:** Open `04_Quantity_Takeoff` and input your engineering facts.
-Log the Project ID, Division / Trade, Item Description, Quantity, Material Unit Rate, Labor Hours / Unit, and Equipment Unit Rate. *The applied labor rate automatically populates from your Step 1 trade-rate assumptions.*
-
-### Step 4: Analyze the Pipeline & Download the Reusable Excel Template
-**Action:** Let `05_Estimate_Engine` run the cost chain automatically, then export your data.
-Review `06_Bid_Summary` for project pricing, `07_Bid_Tracker` for tender pipeline tracking, and `08_Dashboard` for management KPIs. 
-
-**Ready to deploy for your next tender?**  
-📥 **[Download the fully functional Excel MEP Estimating Workbook here](https://www.theseusworkshop.com/l/sbazzz?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=commercial-hvac-plumbing-estimating)** and reuse it across all future projects.
+| User Question / Bidding Pain Point | What the Workbook Handles | Result or Decision Supported |
+|---|---|---|
+| **Blind Bid Totals** — *What is actually driving our final tender price?* | Separates direct material, direct labor, equipment/subcontract cost, overhead, contingency, and markup inside `05_Estimate_Engine`. | Transparent project-level cost build-up where every dollar in the final bid traces back to a specific cost layer. |
+| **Disconnected Takeoffs** — *Which quantities belong to which project and trade?* | Links `Project ID`, `Division / Trade`, item description, unit, quantity, material rate, labor-hours-per-unit, and equipment rate in `04_Quantity_Takeoff`. | Permanent audit trail connecting engineering takeoff quantities directly to commercial pricing outputs. |
+| **Outdated Trade Labor Costs** — *Are we applying current trade hourly rates consistently?* | Maintains standard HVAC and plumbing trade labor rates in `02_Assumptions` and applies them automatically via formula lookup. | Consistent labor costing across all divisions; updating a trade rate once updates every linked takeoff line. |
+| **Broken Pricing Formulas** — *Did a last-minute margin edit corrupt the sheet?* | Controls overhead, contingency, and target markup centrally in `02_Assumptions`, keeping `05_Estimate_Engine` strictly calculation-only. | Safe, rapid commercial pricing adjustments right before bid submission without overwriting line-item formulas. |
+| **Lost Bid History** — *How much work is pending, won, or lost across tenders?* | Consolidates project bids and controlled status values (`Draft`, `Submitted`, `Won`, `Lost`, `Pending`) in `07_Bid_Tracker`. | Portfolio-level pipeline visibility, awarded tender value, lost opportunities, and historical win-rate analytics. |
+| **No Executive Overview** — *How healthy is our overall bidding pipeline?* | Aggregates project summaries in `06_Bid_Summary` and management KPIs in `08_Dashboard` directly from the single calculation engine. | Decision-ready management view of active bids, cost composition, and commercial bid structure. |
 
 ---
 
-## Why I Built This Alternative to Construction Bidding Software
+## Quick Start Workflow
 
-Commercial estimating rarely fails because an estimator cannot multiply quantity by rate. It becomes unreliable when **engineering facts, commercial assumptions, and final pricing decisions become mixed together**.
+Follow these four steps in the Excel workbook to turn raw piping, ductwork, and equipment takeoffs into an auditable bid baseline and live pipeline tracker.
 
-A quantity may come from a takeoff software. A material rate may come from a supplier quote. A labor rate may come from a standard trade assumption. Overhead may be embedded in a formula. Contingency may be added manually. Markup may then be changed immediately before submission.
+### Step 1: Set Commercial Assumptions (`02_Assumptions`)
+Configure your global commercial controls in one place before pricing any project: Currency Symbol, Overhead Rate, Target Markup, Contingency Rate, Standard Trade Labor Rates, and Standard Equipment Rates. *Keep commercial policy in this tab rather than typing rates into individual estimate formulas.*
 
-The final number can still look reasonable, but the reasoning behind the number becomes impossible to audit. I built this toolkit around a simple separation rule:
+### Step 2: Create the Project Record (`03_Project_Setup`)
+Register each tender by entering `Project ID`, Project Name, Client Name, Bid Date, Lead Estimator, and Bid Status (`Draft`, `Submitted`, `Won`, `Lost`, or `Pending`). The **`Project ID`** serves as the primary key linking your project metadata to quantity takeoffs, bid summaries, and pipeline reports.
 
-> **Engineering facts should be entered once. Commercial assumptions should be controlled centrally. The construction calculation must remain reproducible.**
+### Step 3: Enter the MEP Quantity Takeoff (`04_Quantity_Takeoff`)
+Log your engineering facts line by line: `Project ID`, `Division / Trade`, Item Description, Unit, Quantity, Material Unit Rate, Labor Hours / Unit, and Equipment Unit Rate. The **Applied Labor Rate** populates automatically from your Step 1 trade-rate table—no manual rate entry required.
 
-For example, a line such as `4" Copper Pipe Type L` carries its project ID, trade, unit, quantity, material rate, labor-hours-per-unit, and equipment/subcontract rate as undeniable engineering facts. The engine then processes this into direct material cost, direct labor cost, and direct equipment cost before safely applying overhead, contingency, and markup.
+### Step 4: Review Bid Pricing & Track the Pipeline (`05_Estimate_Engine` → `06_Bid_Summary` → `07_Bid_Tracker` → `08_Dashboard`)
+Let `05_Estimate_Engine` calculate direct material, labor, equipment, overhead, contingency, markup, and final line-item bids automatically. Then inspect:
+- **`06_Bid_Summary`** for a selected project's complete cost structure and commercial margins.
+- **`07_Bid_Tracker`** to update bid statuses and monitor awarded value and win rate across all tenders.
+- **`08_Dashboard`** for management-level pipeline and cost-composition visibility.
+
+> **Browser Trial vs. Excel Workbook Scope:** In the [Browser Trial Experience](https://hyvoid.github.io/commercial-plumbing-estimating/), you can explore a representative input-to-pricing sequence to see how engineering quantities flow through commercial assumptions into a bid build-up. Full multi-project records (`03_Project_Setup`), reusable trade libraries (`02_Assumptions`), persistent takeoffs (`04_Quantity_Takeoff`), project summaries (`06_Bid_Summary`), and multi-tender tracking (`07_Bid_Tracker`, `08_Dashboard`) require the [Full Excel Workbook](https://www.theseusworkshop.com/l/sbazzz?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=commercial-hvac-plumbing-estimating).
+
+---
+
+## The Business Logic & Methodology
+
+### The Industry Logic Behind Commercial MEP Bid Estimating (and 3 Costly Blind Spots)
+
+Commercial estimating rarely fails because an estimator cannot multiply quantity by unit rate. It becomes unreliable when **engineering facts, commercial assumptions, and final pricing decisions get mixed together**.
+
+> **Core Principle:** Engineering facts should be entered once. Commercial assumptions should be controlled centrally. The construction calculation must remain reproducible.
+
+For example, a takeoff line such as `4" Copper Pipe Type L` carries its project ID, trade, unit, quantity, material unit rate, labor hours per unit, and equipment/subcontract rate as measurable engineering facts. The calculation engine converts those facts into direct costs first, then layers operational overhead, risk contingency, and commercial markup in a clear, auditable chain:
 
 ```text
 MEP Quantity Takeoff
@@ -97,404 +101,163 @@ Commercial Markup
 Final Bid Submission
 ```
 
-## Technical Details — Continued
+When estimators skip this separation, three recurring blind spots distort bid decisions:
 
-<details>
-<summary>For technical reviewers, Excel practitioners, and collaborators</summary>
+1. **Blind Spot 1 — The Single-Number Bid ("Blended Selling Price")**
+   - **What happens in practice:** A bid is reviewed and submitted based primarily on the final total and an informal sense of whether the number "feels competitive."
+   - **Why it fails:** Direct production costs (material, labor, equipment) are blended with overhead recovery, risk contingency, and target profit. You cannot see whether a price swing came from a supplier copper quote, labor-hour productivity, or an omitted risk allowance.
+   - **Consequence:** Bids appear competitive only because operating overhead or risk contingency was understated, omitted, or inconsistently applied across sections.
+   - **How this workbook addresses it:** `05_Estimate_Engine` explicitly separates Direct Material, Direct Labor, Direct Equipment, Direct Cost Subtotal, Overhead Allocation, Contingency Amount, Markup Amount, and Final Bid on every line item.
 
-### Three Traps That Catch Even Experienced Estimators
+2. **Blind Spot 2 — Uncontrolled Trade-to-Labor Matching ("Stale Labor Rate Drift")**
+   - **What happens in practice:** Labor costs look competitive on a mixed plumbing and HVAC project, supporting a lower target selling price.
+   - **Why it fails:** Labor quantity (`Labor Hours / Unit`) and labor price (`Hourly Rate`) are independent variables. Manually typing hourly rates across hundreds of rows frequently leaves specialized plumbing, sheet metal, or mechanical piping lines carrying generic or outdated rates.
+   - **Consequence:** Direct labor exposure is silently understated even when takeoff quantities and labor-hour productivity factors are accurate.
+   - **How this workbook addresses it:** Trade-to-rate mapping lives centrally in `02_Assumptions`, and `04_Quantity_Takeoff` derives `Applied Labor Rate` automatically from `Division / Trade` using dynamic `MAP` / `LAMBDA` / `XLOOKUP` formulas.
 
-#### Trap 1 — Treating the final bid as a single number
-
-**1. A decision was made.**
-A bid is submitted after reviewing only the final selling price and an overall expected margin.
-
-**2. The decision relied on an unnoticed model weakness.**
-The estimate did not clearly separate direct production cost from overhead, contingency, and markup.
-
-**3. The flaw changes the recommendation.**
-A bid can appear competitive because the visible direct-cost figure looks acceptable, while the commercial adjustments needed to cover operating overhead and project uncertainty are missing, understated, or inconsistently applied.
-
-**4. Why the reasoning is incorrect.**
-The selling price is the result of several different economic layers. Treating those layers as one number makes it difficult to determine whether a price change is responding to material cost, labor exposure, equipment/subcontract exposure, overhead recovery, risk allowance, or target commercial return.
-
-**5. Corrected approach.**
-Separate the calculation into:
-
-```text
-Material Cost
-+
-Labor Cost
-+
-Equipment / Subcontract Cost
-=
-Direct Cost
-
-Direct Cost
-+
-Overhead
-+
-Contingency
-+
-Markup
-=
-Final Bid
-```
-
-**6. Corrected decision outcome.**
-The estimator can revise one commercial assumption without rebuilding the estimate. A reviewer can also trace the final bid back to the underlying cost components.
-
-**7. Formula**
-
-<details>
-<summary>Direct cost and final bid calculation</summary>
-
-```excel
-Direct Material Cost
-= Quantity × Material Unit Rate
-
-Direct Labor Cost
-= Quantity × Labor Hours / Unit × Applied Labor Rate
-
-Direct Equipment Cost
-= Quantity × Equipment Unit Rate
-
-Direct Cost Subtotal
-= Direct Material Cost
-+ Direct Labor Cost
-+ Direct Equipment Cost
-```
-
-The source design defines the direct-cost subtotal as the calculation base for subsequent overhead, contingency, and markup allocation. 
-
-```excel
-Overhead Allocation
-= Direct Cost Subtotal
-  × '02_Assumptions'!$B$5
-
-Contingency Amount
-= (Direct Cost Subtotal + Overhead Allocation)
-  × '02_Assumptions'!$B$7
-
-Markup Amount
-= (Direct Cost Subtotal
-  + Overhead Allocation
-  + Contingency Amount)
-  × '02_Assumptions'!$B$6
-
-Line Item Final Bid
-= Direct Cost Subtotal
-+ Overhead Allocation
-+ Contingency Amount
-+ Markup Amount
-```
-
-</details>
+3. **Blind Spot 3 — Isolated Estimate Files ("Pipeline Blindness")**
+   - **What happens in practice:** Estimators save each tender as an isolated workbook. When leadership asks how much work is currently being pursued or what the team's hit rate is, someone has to manually open files and compile a summary.
+   - **Why it fails:** An estimate answers a *project-level pricing question*; a bid tracker answers a *portfolio-level commercial question*. Treating estimates as disconnected files breaks the link between pricing and commercial outcomes.
+   - **Consequence:** Management lacks reliable visibility into pending bid volume, awarded value, lost tenders, and actual win rate.
+   - **How this workbook addresses it:** `03_Project_Setup` enforces controlled bid statuses (`Draft`, `Submitted`, `Won`, `Lost`, `Pending`) tied to `Project ID`, feeding `07_Bid_Tracker` and `08_Dashboard` automatically from the same estimate outputs.
 
 ---
 
-#### Trap 2 — Using a labor rate without controlling the trade relationship
+### Why Separating Facts from Commercial Assumptions Sounds Simple — But Breaks Down in DIY Spreadsheets
 
-**1. A decision was made.**
-An estimate is considered competitive because the labor component appears low enough to support the target selling price.
+Keeping direct costs, trade rates, and commercial markups separate looks straightforward on a five-line quote. On real commercial plumbing and mechanical bids—spanning multiple divisions, shifting vendor quotes, last-minute margin revisions, and concurrent tenders—several interacting factors cause manual spreadsheets to break down:
 
-**2. The decision relied on an unnoticed faulty input.**
-The labor rate applied to a takeoff line does not consistently correspond to the division or trade represented by that line.
-
-**3. The flaw changes the recommendation.**
-A project containing plumbing piping, HVAC ducting, or other specialized work may be priced using a generic or stale labor assumption. The resulting direct labor cost is understated even when the quantity and labor-hours-per-unit assumptions are correct.
-
-**4. Why the reasoning is incorrect.**
-Labor quantity and labor price are different dimensions.
-
-A correct labor-hours estimate multiplied by an incorrect hourly rate still produces an incorrect labor cost.
-
-**5. Corrected approach.**
-Keep the trade-to-rate relationship in the centralized assumptions area and derive the applied labor rate from the selected division/trade.
-
-**6. Corrected decision outcome.**
-The estimate becomes consistent across projects using the same estimating policy. If a standard labor rate changes, the assumption can be updated centrally instead of searching individual estimates.
-
-**7. Formula**
-
-<details>
-<summary>Trade-based labor-rate matching</summary>
-
-```excel
-=MAP(
-    B2:B1000,
-    LAMBDA(
-        trade,
-        IF(
-            trade="",
-            "",
-            XLOOKUP(
-                trade,
-                '02_Assumptions'!$B$11:$B$20,
-                '02_Assumptions'!$C$11:$C$20,
-                '02_Assumptions'!$C$11
-            )
-        )
-    )
-)
-```
-
-**Starting cell:** `H2`
-
-**Working range:** `H2:H1000`
-
-The source specifies `Applied Labor Rate` as a formula-generated field and uses `MAP`, `LAMBDA`, and `XLOOKUP` to match the takeoff division/trade to the standard labor-rate table. 
-
-</details>
+| Interacting Factor | What Goes Wrong in a DIY Spreadsheet / Manual Process | How This Workbook Handles It |
+|---|---|---|
+| **Trade-to-Labor Rate Synchronization** | Hourly rates are typed directly into rows; when union, crew, or trade rates change, stale rates remain buried in older line items. | Centralizes standard trade rates in `02_Assumptions!B11:C20` and auto-populates `Applied Labor Rate` in `04_Quantity_Takeoff` via `MAP`/`LAMBDA`/`XLOOKUP`. |
+| **Compounding Commercial Layers** | Overhead, contingency, and markup are hardcoded inside ad-hoc formulas (`=G2*1.10`) or applied on inconsistent bases across tabs. | Enforces one transparent sequence (`Direct Cost` → `Overhead` → `Contingency` → `Markup`) referencing locked parameter cells (`02_Assumptions!$B$5:$B$7`). |
+| **Growing Takeoff Line Counts** | Copying formulas down hundreds of rows introduces missed rows, broken relative references, or inconsistent rounding. | Uses dynamic-array spill formulas in `04_Quantity_Takeoff` and `05_Estimate_Engine` (`A2:A1000`) configured once in the top row. |
+| **Input vs. Formula Overwrites** | Last-minute bid adjustments get typed directly over calculated totals, destroying auditability for future revisions or post-award review. | Separates manual input sheets (`03_Project_Setup`, `04_Quantity_Takeoff`) from a strictly calculation-only `05_Estimate_Engine` with visual color coding (blue inputs, gray formulas, yellow parameters). |
+| **Project-Key Referential Integrity** | Multi-project tabs drift out of sync when project names are retyped slightly differently across takeoff and summary sheets. | Uses `Project ID` as a single primary key connecting `03_Project_Setup`, `04_Quantity_Takeoff`, `05_Estimate_Engine`, `06_Bid_Summary`, `07_Bid_Tracker`, and `08_Dashboard`. |
+| **Post-Submission Status Tracking** | Bid totals sit in estimating folders while win/loss tracking happens in a separate spreadsheet that quickly falls behind revised bid values. | Connects `05_Estimate_Engine` totals directly to controlled project statuses in `07_Bid_Tracker` and `08_Dashboard` without duplicating calculations. |
 
 ---
 
-#### Trap 3 — Managing bids as isolated estimates instead of a pipeline
+### Everyday DIY Estimating Spreadsheets vs. This Workbook
 
-**1. A decision was made.**
-Management reviews individual estimates when they need to know how much work is currently being pursued.
+Manual spreadsheets can work well for quick, one-off quotes. The difference becomes clear when you need repeatable, auditable pricing across multiple commercial tenders:
 
-**2. The decision relied on an unnoticed process failure.**
-The estimating workbook contains the bid amount, but the post-estimate status is not consistently consolidated.
-
-**3. The flaw changes the recommendation.**
-Management may know that several bids were prepared without knowing how much value is still pending, which opportunities were won or lost, or what the overall bid pipeline looks like.
-
-**4. Why the reasoning is incorrect.**
-An estimate answers a project-level pricing question.
-
-A bid tracker answers a portfolio-level commercial question.
-
-Those are different decisions and require different views of the same project master data.
-
-**5. Corrected approach.**
-Maintain the project master with a controlled bid-status field:
-
-```text
-Draft
-Submitted
-Won
-Lost
-Pending
-```
-
-Then use the project-level estimate outputs and project status as the basis for the bid-tracking view.
-
-**6. Corrected decision outcome.**
-Management can move from:
-
-```text
-"What is this project's estimate?"
-```
-
-to:
-
-```text
-"What does the current estimating pipeline represent?"
-```
-
-The source architecture explicitly defines `07_Bid_Tracker` as the bid pipeline view for project bid amounts, award status, and win-rate information. 
-
-**7. Formula**
-
-<details>
-<summary>Pipeline aggregation logic</summary>
-
-The implementation specification establishes the tracker as an output layer consuming the project and estimate layers. The exact workbook formula implementation for every tracker KPI is not fully specified in the available source material, so the following should be treated as the intended calculation logic rather than an asserted source formula:
-
-```excel
-Active / Open Bids
-= COUNTIFS(Bid_Status_Range, "Submitted")
-+ COUNTIFS(Bid_Status_Range, "Pending")
-+ COUNTIFS(Bid_Status_Range, "Draft")
-```
-
-```excel
-Won Value
-= SUMIFS(
-    Final_Bid_Range,
-    Bid_Status_Range,
-    "Won"
-)
-```
-
-```excel
-Win Rate
-= IFERROR(
-    Won_Count /
-    (Won_Count + Lost_Count),
-    0
-)
-```
-
-The source confirms the business purpose of the tracker but does not provide a complete cell-by-cell formula dictionary for these output KPIs. 
-
-</details>
+| Real-World Estimating Challenge | Common DIY / Manual Approach | How This Workbook Handles It |
+|---|---|---|
+| **Revising Overhead or Markup Before Submission** | Hunt through formula columns or adjust a manual bottom-line plug, risking broken links or hidden discrepancies. | Update `Overhead Rate`, `Contingency Rate`, or `Target Markup` once in `02_Assumptions`; every line item and project summary recalculates automatically. |
+| **Auditing a Bid with a Senior Estimator or PM** | Click through individual cells to decipher which rates are supplier quotes, which are standard trade assumptions, and where margin was added. | Inspect `06_Bid_Summary` for the full cost-layer share (material, labor, equipment, overhead, contingency, markup) backed by traceable line items in `04_Quantity_Takeoff` and `05_Estimate_Engine`. |
+| **Maintaining Standard Trade Labor Rates** | Copy rates from a previous job's spreadsheet, increasing the risk of carrying forward outdated hourly rates. | Maintain one master trade-rate table in `02_Assumptions` that feeds every matching `Division / Trade` automatically. |
+| **Tracking Active Bids & Win Rate** | Maintain a separate bid log by manually re-entering final totals whenever an addendum or revision changes a quote. | Pulls project bid totals directly from `05_Estimate_Engine` into `07_Bid_Tracker` and `08_Dashboard`, keeping pipeline value and win rate aligned with the latest estimate. |
 
 ---
 
-### Example Scenario
+## Who This Toolkit Is Built For (Roles & Supported Scenarios)
 
-Consider a commercial mechanical project with a mixed piping and equipment scope.
+### Intended Users
+- **Mechanical Estimators (HVAC Bidding):** Price ductwork, RTUs, piping, and mechanical equipment in a clean Excel structure that separates takeoff quantities from commercial markup rules.
+- **Commercial Plumbing Contractors (Plumbing Takeoffs):** Apply standardized trade labor rates consistently across linear feet of copper, PVC, fixtures, and specialty assemblies without rebuilding formulas per job.
+- **Construction Project Managers (Bid Tracking):** Monitor multiple active tenders across `Draft`, `Submitted`, `Won`, `Lost`, and `Pending` states with portfolio-level awarded value and win-rate visibility.
+- **Preconstruction Managers (MEP Estimating Governance):** Standardize how estimating teams separate supplier material quotes, labor productivity assumptions, overhead, contingency, and target markup.
 
-The takeoff contains:
+### Supported Scenarios vs. Scope Boundaries
+- **Well suited for:** Commercial plumbing, HVAC, and mechanical subcontract bid estimating; multi-project tender pipeline tracking; estimators using modern Microsoft Excel (Microsoft 365 / Excel supporting dynamic array functions `MAP`, `LAMBDA`, and `XLOOKUP`) who want an offline, subscription-free workbook.
+- **Outside current scope (requires separate tools or adaptation):** Automated blueprint PDF/CAD quantity extraction (enter measured takeoff quantities from your takeoff tool into `04_Quantity_Takeoff`), live ERP/supplier price-book API feeds, post-award progress billing or job-cost accounting, and legacy Excel versions that do not support `MAP`, `LAMBDA`, or `XLOOKUP`.
 
-| Input               |                   Value |
-| ------------------- | ----------------------: |
-| Project ID          |          `PRJ-2026-014` |
-| Division / Trade    |       `Plumbing-Piping` |
-| Item                | `4" Copper Pipe Type L` |
-| Quantity            |              `1,200 LF` |
-| Material Unit Rate  |           `$18.50 / LF` |
-| Labor Hours / Unit  |          `0.12 hr / LF` |
-| Applied Labor Rate  |           `$48.00 / hr` |
-| Equipment Unit Rate |            `$1.50 / LF` |
+---
 
-The material component is:
+## Technical Details
 
-```text
-1,200 × $18.50
-= $22,200
-```
+<details>
+<summary>Workbook architecture, worked example, formula reference, validation rules, implementation notes, and reproducibility checklist</summary>
 
-The labor component is:
+### Workbook Architecture & Data Flow
+
+The Excel workbook is organized into a one-directional dependency chain so management views never become disconnected second models:
 
 ```text
-1,200 × 0.12 × $48.00
-= $6,912
+02_Assumptions (Commercial Policy & Standard Trade/Equipment Rates)
+        │
+        ▼
+03_Project_Setup (Project ID Master & Controlled Bid Status)
+        │
+        │ Project ID
+        ▼
+04_Quantity_Takeoff (Engineering Facts + Automated Applied Labor Rate)
+        │
+        │ Project ID
+        ▼
+05_Estimate_Engine (Calculation-Only Direct & Commercial Cost Layers)
+        │
+        ├────────► 06_Bid_Summary (Selected Project Cost Breakdown)
+        ├────────► 07_Bid_Tracker (Portfolio Pipeline & Win-Rate View)
+        └────────► 08_Dashboard (Executive Management View)
 ```
 
-The equipment component is:
+**Visual input convention:** Blue cells represent manual user inputs, gray cells represent formula-generated outputs, and yellow cells represent centralized parameter controls.
 
-```text
-1,200 × $1.50
-= $1,800
-```
+**Browser Demo technical boundary:** The GitHub Pages browser trial (`https://hyvoid.github.io/commercial-plumbing-estimating/`) implements a lightweight client-side walkthrough of the cost build-up logic for evaluation purposes. It does not replicate the multi-sheet Excel architecture, dynamic-array calculation engine, or persistent multi-project tracking workbooks documented below.
 
-The direct cost therefore becomes:
+---
 
-```text
-$22,200
-+ $6,912
-+ $1,800
-= $30,912
-```
+### Illustrative Worked Example
 
-Assume the commercial assumptions are:
+Consider a commercial mechanical project line item with the following takeoff inputs:
 
-| Parameter     | Rate |
-| ------------- | ---: |
-| Overhead      |  10% |
-| Contingency   |   5% |
-| Target Markup |  15% |
+| Input | Value |
+|---|---:|
+| Project ID | `PRJ-2026-014` |
+| Division / Trade | `Plumbing-Piping` |
+| Item | `4" Copper Pipe Type L` |
+| Quantity | `1,200 LF` |
+| Material Unit Rate | `$18.50 / LF` |
+| Labor Hours / Unit | `0.12 hr / LF` |
+| Applied Labor Rate (lookup) | `$48.00 / hr` |
+| Equipment Unit Rate | `$1.50 / LF` |
 
-Overhead:
+**Direct cost build-up:**
+- Direct Material Cost: `1,200 × $18.50 = $22,200.00`
+- Direct Labor Cost: `1,200 × 0.12 × $48.00 = $6,912.00`
+- Direct Equipment Cost: `1,200 × $1.50 = $1,800.00`
+- **Direct Cost Subtotal:** `$22,200.00 + $6,912.00 + $1,800.00 = $30,912.00`
 
-```text
-$30,912 × 10%
-= $3,091.20
-```
+**Commercial adjustments** (assuming Overhead = `10%`, Contingency = `5%`, Target Markup = `15%` in `02_Assumptions`):
+- Overhead: `$30,912.00 × 10% = $3,091.20`
+- Contingency: `($30,912.00 + $3,091.20) × 5% = $1,700.16`
+- Markup: `($30,912.00 + $3,091.20 + $1,700.16) × 15% = $5,355.50`
+- **Line Item Final Bid:** `$30,912.00 + $3,091.20 + $1,700.16 + $5,355.50 = $41,058.86`
 
-Contingency:
+**Resulting traceable cost structure:**
 
-```text
-($30,912 + $3,091.20) × 5%
-= $1,700.16
-```
+| Cost Layer | Amount | Share of Final Bid |
+|---|---:|---:|
+| Direct Material | $22,200.00 | 54.09% |
+| Direct Labor | $6,912.00 | 16.84% |
+| Direct Equipment | $1,800.00 | 4.38% |
+| Overhead | $3,091.20 | 7.53% |
+| Contingency | $1,700.16 | 4.14% |
+| Markup | $5,355.50 | 13.05% |
+| **Final Bid** | **$41,058.86** | **100.00%** |
 
-Markup:
-
-```text
-($30,912 + $3,091.20 + $1,700.16) × 15%
-= $5,355.50
-```
-
-Final bid:
-
-```text
-$30,912.00
-+ $3,091.20
-+ $1,700.16
-+ $5,355.50
-= $41,058.86
-```
-
-The useful result is not merely the final `$41,058.86`.
-
-The estimate now provides a traceable cost structure:
-
-| Cost Layer       |         Amount | Share of Final Bid |
-| ---------------- | -------------: | -----------------: |
-| Direct Material  |     $22,200.00 |             54.09% |
-| Direct Labor     |      $6,912.00 |             16.84% |
-| Direct Equipment |      $1,800.00 |              4.38% |
-| Overhead         |      $3,091.20 |              7.53% |
-| Contingency      |      $1,700.16 |              4.14% |
-| Markup           |      $5,355.50 |             13.05% |
-| **Final Bid**    | **$41,058.86** |        **100.00%** |
-
-This changes the review conversation.
-
-Instead of asking whether `$41,058.86` "feels competitive," the estimator can identify the actual cost drivers.
-
-The project has a particularly large material component. Labor is the second-largest direct cost. Equipment exposure is relatively smaller. The commercial adjustments are separately visible.
-
-If the material quotation changes, the material input can be updated.
-
-If the standard labor rate changes, the applied labor rate can update from the assumptions table.
-
-If the commercial policy changes, overhead, contingency, or markup can be changed centrally.
-
-The calculation chain then remains:
-
-```text
-Project
-   ↓
-Quantity Takeoff
-   ↓
-Base Rates
-   ↓
-Direct Cost
-   ↓
-Commercial Adjustments
-   ↓
-Final Bid
-   ↓
-Bid Status
-   ↓
-Pipeline / Management View
-```
-
-That is the intended decision-support boundary of the workbook: **make the number easier to build, inspect, revise, and carry into the next commercial decision.**
+---
 
 ### Formula Reference
 
-The following formula groups document the calculation logic specified by the source implementation. The formulas are deliberately kept close to their workbook structure so that another Excel practitioner can reproduce the calculation chain.
+#### `02_Assumptions` — Global Commercial Parameters
 
-<details>
-<summary>02_Assumptions — Global Commercial Parameters</summary>
+| Cell / Range | Parameter | Purpose |
+|---|---|---|
+| `B4` | Currency Symbol | Controls global currency presentation |
+| `B5` | Overhead Rate | Controls overhead allocation |
+| `B6` | Target Markup | Controls commercial markup |
+| `B7` | Contingency Rate | Controls risk allowance |
+| `B11:B20` | Trade Name | Standard trade lookup keys |
+| `C11:C20` | Labor Rate / Hr | Standard labor cost rates |
+| `E11:E20` | Equipment Type | Standard equipment categories |
+| `F11:F20` | Equipment Rate / Hr | Standard equipment rates |
 
-| Cell / Range | Parameter           | Purpose                               |
-| ------------ | ------------------- | ------------------------------------- |
-| `B4`         | Currency Symbol     | Controls global currency presentation |
-| `B5`         | Overhead Rate       | Controls overhead allocation          |
-| `B6`         | Target Markup       | Controls commercial markup            |
-| `B7`         | Contingency Rate    | Controls risk allowance               |
-| `B11:B20`    | Trade Name          | Standard trade lookup keys            |
-| `C11:C20`    | Labor Rate / Hr     | Standard labor cost rates             |
-| `E11:E20`    | Equipment Type      | Standard equipment categories         |
-| `F11:F20`    | Equipment Rate / Hr | Standard equipment rates              |
+*Rule:* Downstream calculation formulas reference these parameter cells rather than hardcoding rates (for example, `=G2*'02_Assumptions'!$B$5` instead of `=G2*10%`).
 
-The source identifies this sheet as the centralized parameter layer and specifically defines overhead, target markup, contingency, labor rates, and equipment rates as controlled inputs. 
-
-**Non-obvious rule:** downstream calculation formulas should reference these cells rather than embedding commercial assumptions directly.
-
-</details>
-
-<details>
-<summary>04_Quantity_Takeoff — Labor Rate Lookup</summary>
-
-**Purpose:** Automatically determine the applied labor rate from the selected division/trade.
+#### `04_Quantity_Takeoff` — Trade-Based Labor Rate Lookup (`H2`, spilling `H2:H1000`)
 
 ```excel
 =MAP(
@@ -515,23 +278,9 @@ The source identifies this sheet as the centralized parameter layer and specific
 )
 ```
 
-**Input:** `Division / Trade`
+#### `05_Estimate_Engine` — Calculation-Only Cost Chain
 
-**Output:** `Applied Labor Rate`
-
-**Starting cell:** `H2`
-
-**Design:** one configured formula spills through the working range.
-
-The source explicitly identifies `H` as formula-generated and ties it to the centralized trade-rate assumptions. 
-
-</details>
-
-<details>
-<summary>05_Estimate_Engine — Source Data Inheritance</summary>
-
-**Purpose:** Keep the calculation layer synchronized with the takeoff layer.
-
+- **Source Data Inheritance (`Project ID`, `Division`, `Item Description`):**
 ```excel
 =IF(
     '04_Quantity_Takeoff'!A2:A1000="",
@@ -540,23 +289,7 @@ The source explicitly identifies `H` as formula-generated and ties it to the cen
 )
 ```
 
-This inherits:
-
-```text
-Project ID
-Division
-Item Description
-```
-
-from `04_Quantity_Takeoff`.
-
-The source defines `05_Estimate_Engine` as a pure calculation layer and prohibits manual entry in the calculation area. 
-
-</details>
-
-<details>
-<summary>05_Estimate_Engine — Direct Material Cost</summary>
-
+- **Direct Material Cost (`D2:D1000` — `Quantity × Material Unit Rate`):**
 ```excel
 =IF(
     '04_Quantity_Takeoff'!A2:A1000="",
@@ -566,21 +299,7 @@ The source defines `05_Estimate_Engine` as a pure calculation layer and prohibit
 )
 ```
 
-**Purpose:**
-
-```text
-Quantity × Material Unit Rate
-```
-
-**Output:** `Direct Material Cost`
-
-The source specifies `D2:D1000` as the spill range for this calculation. 
-
-</details>
-
-<details>
-<summary>05_Estimate_Engine — Direct Labor Cost</summary>
-
+- **Direct Labor Cost (`E2:E1000` — `Quantity × Labor Hours / Unit × Applied Labor Rate`):**
 ```excel
 =IF(
     '04_Quantity_Takeoff'!A2:A1000="",
@@ -591,23 +310,7 @@ The source specifies `D2:D1000` as the spill range for this calculation.
 )
 ```
 
-**Purpose:**
-
-```text
-Quantity
-× Labor Hours / Unit
-× Applied Labor Rate
-```
-
-**Output:** `Direct Labor Cost`
-
-The source specifies this as the labor-cost calculation and identifies labor as a direct project cost component. 
-
-</details>
-
-<details>
-<summary>05_Estimate_Engine — Direct Equipment Cost</summary>
-
+- **Direct Equipment Cost (`F2:F1000` — `Quantity × Equipment Unit Rate`):**
 ```excel
 =IF(
     '04_Quantity_Takeoff'!A2:A1000="",
@@ -617,162 +320,54 @@ The source specifies this as the labor-cost calculation and identifies labor as 
 )
 ```
 
-**Purpose:**
-
-```text
-Quantity × Equipment Unit Rate
-```
-
-**Output:** `Direct Equipment Cost`
-
-The source treats this component as the direct equipment / subcontract cost layer. 
-
-</details>
-
-<details>
-<summary>05_Estimate_Engine — Direct Cost Subtotal</summary>
-
+- **Direct Cost Subtotal (`G2:G1000`):**
 ```excel
 =IF(
     '04_Quantity_Takeoff'!A2:A1000="",
     "",
-    D2:D1000
-    + E2:E1000
-    + F2:F1000
+    D2:D1000 + E2:E1000 + F2:F1000
 )
 ```
 
-**Purpose:**
-
-```text
-Direct Material Cost
-+ Direct Labor Cost
-+ Direct Equipment Cost
-```
-
-**Output:** `Direct Cost Subtotal`
-
-This subtotal becomes the base for the commercial adjustment stages. 
-
-</details>
-
-<details>
-<summary>05_Estimate_Engine — Overhead Allocation</summary>
-
+- **Overhead Allocation (`H2:H1000` — `Direct Cost Subtotal × Overhead Rate`):**
 ```excel
 =IF(
     '04_Quantity_Takeoff'!A2:A1000="",
     "",
-    G2:G1000
-    * '02_Assumptions'!$B$5
+    G2:G1000 * '02_Assumptions'!$B$5
 )
 ```
 
-**Purpose:**
-
-```text
-Direct Cost Subtotal × Overhead Rate
-```
-
-**Parameter:** `02_Assumptions!B5`
-
-The source explicitly defines `B5` as the global overhead-rate parameter. 
-
-</details>
-
-<details>
-<summary>05_Estimate_Engine — Contingency Amount</summary>
-
+- **Contingency Amount (`I2:I1000` — `(Direct Cost + Overhead) × Contingency Rate`):**
 ```excel
 =IF(
     '04_Quantity_Takeoff'!A2:A1000="",
     "",
-    (G2:G1000 + H2:H1000)
-    * '02_Assumptions'!$B$7
+    (G2:G1000 + H2:H1000) * '02_Assumptions'!$B$7
 )
 ```
 
-**Purpose:**
-
-```text
-(Direct Cost + Overhead) × Contingency Rate
-```
-
-**Parameter:** `02_Assumptions!B7`
-
-The source defines contingency as a risk allowance applied after direct cost and overhead. 
-
-</details>
-
-<details>
-<summary>05_Estimate_Engine — Markup Amount</summary>
-
+- **Markup Amount (`J2:J1000` — `(Direct Cost + Overhead + Contingency) × Target Markup`):**
 ```excel
 =IF(
     '04_Quantity_Takeoff'!A2:A1000="",
     "",
-    (G2:G1000
-    + H2:H1000
-    + I2:I1000)
-    * '02_Assumptions'!$B$6
+    (G2:G1000 + H2:H1000 + I2:I1000) * '02_Assumptions'!$B$6
 )
 ```
 
-**Purpose:**
-
-```text
-(Direct Cost + Overhead + Contingency)
-× Target Markup
-```
-
-**Parameter:** `02_Assumptions!B6`
-
-The source defines `B6` as the target markup parameter used to determine the final commercial uplift. 
-
-</details>
-
-<details>
-<summary>05_Estimate_Engine — Final Bid</summary>
-
+- **Line Item Final Bid (`K2:K1000`):**
 ```excel
 =IF(
     '04_Quantity_Takeoff'!A2:A1000="",
     "",
-    G2:G1000
-    + H2:H1000
-    + I2:I1000
-    + J2:J1000
+    G2:G1000 + H2:H1000 + I2:I1000 + J2:J1000
 )
 ```
 
-**Purpose:**
+#### `06_Bid_Summary` — Project-Level Aggregation Pattern
 
-```text
-Direct Cost
-+ Overhead
-+ Contingency
-+ Markup
-```
-
-**Output:** `Line Item Final Bid`
-
-The source identifies `K` as the final line-item bid output and defines it as the sum of the direct and commercial cost layers. 
-
-</details>
-
-<details>
-<summary>06_Bid_Summary — Project-Level Aggregation</summary>
-
-`06_Bid_Summary` is designed to summarize the estimate for a selected `Project ID`.
-
-The source establishes the business purpose as:
-
-* selecting a project;
-* automatically aggregating the cost structure;
-* exposing commercial metrics;
-* presenting the estimate at project level rather than requiring line-by-line review.
-
-The exact cell-by-cell formulas for the summary sheet are not fully specified in the available source material. Therefore, the following represents the reproducible aggregation pattern rather than an asserted source formula:
+Aggregates each cost layer from `05_Estimate_Engine` for a selected `Project ID` (illustrative `SUMIFS` pattern representing the sheet's aggregation logic):
 
 ```excel
 =SUMIFS(
@@ -782,342 +377,138 @@ The exact cell-by-cell formulas for the summary sheet are not fully specified in
 )
 ```
 
-The same `SUMIFS` pattern can be applied to:
+The same `SUMIFS` pattern applies across Direct Material, Direct Labor, Direct Equipment, Direct Cost Subtotal, Overhead Allocation, Contingency Amount, Markup Amount, and Final Bid.
 
-```text
-Direct Material Cost
-Direct Labor Cost
-Direct Equipment Cost
-Direct Cost Subtotal
-Overhead Allocation
-Contingency Amount
-Markup Amount
-Line Item Final Bid
-```
+#### `07_Bid_Tracker` & `08_Dashboard` — Pipeline Aggregation Logic
 
-The source architecture confirms that `06_Bid_Summary` is downstream of the project and estimate layers and is intended to summarize costs by selected Project ID. 
-
-</details>
-
-<details>
-<summary>07_Bid_Tracker — Portfolio-Level Bid Logic</summary>
-
-`07_Bid_Tracker` moves the model from project-level estimating into pipeline tracking.
-
-The underlying project status values specified by the source are:
-
-```text
-Draft
-Submitted
-Won
-Lost
-Pending
-```
-
-The tracker can therefore organize the estimating portfolio around:
-
-* project;
-* client;
-* bid date;
-* bid amount;
-* current status;
-* awarded value;
-* lost opportunities;
-* win-rate analysis.
-
-The source defines the tracker as the automated view of project bid amounts, award status, and win rate. 
-
-Where a concrete implementation is required, the standard Excel aggregation pattern is:
+Controlled statuses: `Draft`, `Submitted`, `Won`, `Lost`, `Pending`. Intended KPI calculation patterns consuming project master status and `05_Estimate_Engine` outputs:
 
 ```excel
-Won Value
-=SUMIFS(
-    Final_Bid_Range,
-    Bid_Status_Range,
-    "Won"
-)
+Active / Open Bids = COUNTIFS(Bid_Status_Range, "Submitted") + COUNTIFS(Bid_Status_Range, "Pending") + COUNTIFS(Bid_Status_Range, "Draft")
+Won Value          = SUMIFS(Final_Bid_Range, Bid_Status_Range, "Won")
+Won Count          = COUNTIFS(Bid_Status_Range, "Won")
+Lost Count         = COUNTIFS(Bid_Status_Range, "Lost")
+Win Rate           = IFERROR(Won_Count / (Won_Count + Lost_Count), 0)
 ```
 
-```excel
-Won Count
-=COUNTIFS(
-    Bid_Status_Range,
-    "Won"
-)
-```
-
-```excel
-Lost Count
-=COUNTIFS(
-    Bid_Status_Range,
-    "Lost"
-)
-```
-
-```excel
-Win Rate
-=IFERROR(
-    Won Count / (Won Count + Lost Count),
-    0
-)
-```
-
-These formulas document the intended business calculation. They are not presented as source-extracted cell formulas where the source does not specify exact cells.
-
-</details>
-
-<details>
-<summary>08_Dashboard — Management View</summary>
-
-`08_Dashboard` is the final presentation layer.
-
-The source describes this sheet as the management cockpit for visualizing:
-
-* active bids;
-* pipeline;
-* cost composition;
-* bid-related management information.
-
-The dependency direction is:
-
-```text
-03_Project_Setup
-        +
-05_Estimate_Engine
-        ↓
-08_Dashboard
-```
-
-The dashboard should therefore consume existing project and estimate outputs rather than independently recreating cost calculations.
-
-This preserves a single calculation source and prevents the management layer from becoming a second, disconnected estimating model. 
-
-</details>
+---
 
 ### Validation Rules
 
-| Field                     | Rule                                                                              | Error Behavior                                                                                         |
-| ------------------------- | --------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
-| `Project ID`              | Must identify the project master record in `03_Project_Setup`.                    | Unmatched project IDs create broken project-to-takeoff relationships and unreliable project summaries. |
-| `Project Name`            | Entered as project master data.                                                   | Missing name weakens project-level reporting and identification.                                       |
-| `Client Name`             | Entered as project master data.                                                   | Missing client information limits client-level review.                                                 |
-| `Bid Date`                | Use a valid date in `YYYY-MM-DD` format.                                          | Invalid dates compromise bid scheduling and period analysis.                                           |
-| `Estimator`               | Text field identifying the responsible estimator.                                 | Missing ownership weakens review accountability.                                                       |
-| `Bid Status`              | Use controlled values: `Draft`, `Submitted`, `Won`, `Lost`, `Pending`.            | Non-standard values break consistent pipeline grouping.                                                |
-| `Division / Trade`        | Should correspond to the standard trade list where labor-rate lookup is required. | Unmatched values can cause the lookup fallback behavior to be used.                                    |
-| `Item Description`        | Required descriptive takeoff text.                                                | Missing descriptions reduce auditability of line-level estimates.                                      |
-| `Unit`                    | Valid estimating unit such as `LF`, `EA`, or `SQFT`.                              | Incorrect units can invalidate the quantity/rate relationship.                                         |
-| `Quantity`                | Numeric measured takeoff quantity.                                                | Blank or invalid quantities prevent meaningful direct-cost calculation.                                |
-| `Material Unit Rate`      | Numeric material cost basis.                                                      | Missing or incorrect rates distort direct material cost.                                               |
-| `Labor Hours / Unit`      | Numeric labor-effort assumption.                                                  | Missing or incorrect hours distort direct labor cost.                                                  |
-| `Applied Labor Rate`      | Formula-generated from the centralized labor-rate table.                          | Unexpected rate should trigger review of the division/trade mapping and assumptions table.             |
-| `Equipment Unit Rate`     | Numeric equipment or subcontract cost basis.                                      | Missing values produce incomplete equipment/subcontract exposure.                                      |
-| `Overhead Rate`           | Percentage maintained in `02_Assumptions!B5`.                                     | Incorrect value affects all estimates using the parameter.                                             |
-| `Target Markup`           | Percentage maintained in `02_Assumptions!B6`.                                     | Incorrect value changes the commercial selling-price layer.                                            |
-| `Contingency Rate`        | Percentage maintained in `02_Assumptions!B7`.                                     | Incorrect value changes the risk allowance.                                                            |
-| `Calculation Layer`       | `05_Estimate_Engine` should not contain manual input.                             | Manual overrides compromise the intended reproducibility of the estimate.                              |
-| `Currency Symbol`         | Maintained centrally in `02_Assumptions!B4`.                                      | Incorrect configuration affects presentation rather than the underlying numeric calculation.           |
-| `Formula Spill Area`      | Destination cells must remain clear of manual values.                             | Blocked dynamic-array spill produces Excel `#SPILL!` behavior.                                         |
-| `Assumption Cells`        | Commercial parameters must be numeric percentages or valid configured values.     | Invalid assumptions propagate incorrect or unusable calculation results.                               |
-| `Project-to-Takeoff Link` | Every takeoff row should contain a valid Project ID.                              | Orphaned quantity lines cannot be reliably included in project-level reporting.                        |
-| `Project Status`          | Status should remain within the controlled list.                                  | Invalid status values create inconsistent pipeline and win-rate analysis.                              |
+| Field | Rule | Error Behavior |
+|---|---|---|
+| `Project ID` | Must identify the project master record in `03_Project_Setup`. | Unmatched project IDs create broken project-to-takeoff links and unreliable summaries. |
+| `Project Name` | Entered as project master data. | Missing name weakens project-level reporting and identification. |
+| `Client Name` | Entered as project master data. | Missing client information limits client-level review. |
+| `Bid Date` | Valid date in `YYYY-MM-DD` format. | Invalid dates compromise bid scheduling and period analysis. |
+| `Estimator` | Text field identifying the responsible estimator. | Missing ownership weakens review accountability. |
+| `Bid Status` | Controlled values: `Draft`, `Submitted`, `Won`, `Lost`, `Pending`. | Non-standard values break consistent pipeline grouping and win-rate calculations. |
+| `Division / Trade` | Should correspond to the standard trade list in `02_Assumptions`. | Unmatched values fall back to the default lookup rate (`'02_Assumptions'!$C$11`). |
+| `Item Description` | Required descriptive takeoff text. | Missing descriptions reduce auditability of line-level estimates. |
+| `Unit` | Valid estimating unit such as `LF`, `EA`, or `SQFT`. | Incorrect units invalidate the quantity-to-rate relationship. |
+| `Quantity` | Numeric measured takeoff quantity. | Blank or invalid quantities prevent meaningful direct-cost calculation. |
+| `Material Unit Rate` | Numeric material cost basis. | Missing or incorrect rates distort direct material cost. |
+| `Labor Hours / Unit` | Numeric labor-effort assumption. | Missing or incorrect hours distort direct labor cost. |
+| `Applied Labor Rate` | Formula-generated from centralized trade labor-rate table. | Unexpected rates should trigger review of the trade mapping and assumptions table. |
+| `Equipment Unit Rate` | Numeric equipment or subcontract cost basis. | Missing values produce incomplete equipment/subcontract exposure. |
+| `Overhead Rate` | Percentage maintained in `02_Assumptions!B5`. | Incorrect value affects all estimates referencing the parameter. |
+| `Target Markup` | Percentage maintained in `02_Assumptions!B6`. | Incorrect value shifts the commercial selling-price layer. |
+| `Contingency Rate` | Percentage maintained in `02_Assumptions!B7`. | Incorrect value changes the risk allowance. |
+| `Currency Symbol` | Maintained centrally in `02_Assumptions!B4`. | Incorrect configuration affects presentation rather than numeric calculation. |
+| `Calculation Layer` | `05_Estimate_Engine` must contain no manual entries. | Manual overrides break reproducibility and downstream consistency. |
+| `Formula Spill Area` | Destination cells must remain clear of manual values. | Blocked dynamic-array spill causes Excel `#SPILL!` errors. |
+| `Assumption Cells` | Commercial parameters must be numeric percentages or valid values. | Invalid assumptions propagate broken or unusable results. |
+| `Project-to-Takeoff Link` | Every takeoff row must carry a valid `Project ID`. | Orphaned takeoff lines are excluded from project-level reporting. |
 
-The source design explicitly distinguishes **manual input areas, formula-generated areas, and parameter-control areas**, including the convention that blue cells represent manual entry, gray cells represent formulas, and yellow cells represent parameter controls. 
+---
 
 ### Implementation Notes
 
-#### Dynamic-array compatibility
+- **Dynamic-array compatibility:** Requires modern Excel functions (`MAP`, `LAMBDA`, `XLOOKUP`, `IF`, `SUMIFS`). Formulas are entered once in the top calculation row and spill across the working range rather than being manually copied row by row.
+- **Calculation-layer discipline:** Never type manual overrides directly into `05_Estimate_Engine`. Scope changes belong in `04_Quantity_Takeoff`; policy changes belong in `02_Assumptions`.
+- **Separation of facts vs. assumptions:** Project facts (`Project ID`, `Division / Trade`, `Item Description`, `Unit`, `Quantity`, `Material Unit Rate`, `Labor Hours / Unit`, `Equipment Unit Rate`) are maintained independently from commercial assumptions (`Currency Symbol`, `Overhead Rate`, `Target Markup`, `Contingency Rate`, `Standard Labor Rates`, `Equipment Rates`).
 
-The workbook relies on modern Excel functions including:
+---
 
-```text
-MAP
-LAMBDA
-XLOOKUP
-IF
-SUMIFS
-```
-
-The calculation architecture is designed around entering a formula once in the first calculation row and allowing it to spill through the working range.
-
-This is a deliberate alternative to manually copying formulas through every estimate line.
-
-#### Calculation-layer discipline
-
-`05_Estimate_Engine` should remain calculation-only.
-
-The intended boundary is:
-
-```text
-Manual Fact
-    ↓
-Input Sheet
-    ↓
-Formula
-    ↓
-Calculation Output
-    ↓
-Summary
-    ↓
-Management View
-```
-
-A user should not manually edit the calculated direct costs, overhead allocation, contingency, markup, or final bid values.
-
-#### Commercial assumption discipline
-
-The following pattern is intentionally avoided:
-
-```excel
-=G2*10%
-```
-
-when `10%` represents the organization's configurable overhead policy.
-
-The preferred pattern is:
-
-```excel
-=G2*'02_Assumptions'!$B$5
-```
-
-The same rule applies to target markup and contingency.
-
-This keeps commercial policy separate from calculation mechanics.
-
-#### Project-key discipline
-
-`Project ID` functions as the primary key.
-
-The relationship is:
-
-```text
-03_Project_Setup
-        │
-        │ Project ID
-        ▼
-04_Quantity_Takeoff
-        │
-        │ Project ID
-        ▼
-05_Estimate_Engine
-        │
-        ├────────► 06_Bid_Summary
-        ├────────► 07_Bid_Tracker
-        └────────► 08_Dashboard
-```
-
-This is the core referential structure of the workbook.
-
-#### Separation of facts and assumptions
-
-The model distinguishes between:
-
-**Project / engineering facts**
-
-```text
-Project ID
-Division / Trade
-Item Description
-Unit
-Quantity
-Material Unit Rate
-Labor Hours / Unit
-Equipment Unit Rate
-```
-
-and:
-
-**Commercial assumptions**
-
-```text
-Currency Symbol
-Overhead Rate
-Target Markup
-Contingency Rate
-Standard Labor Rates
-Equipment Rates
-```
-
-This distinction is central to reproducibility.
-
-A change in project scope should change the project data.
-
-A change in commercial policy should change the assumptions.
-
-Those two events should not require the same maintenance action.
-
-### Reproducibility Checklist
-
-Before using the workbook for a real bid, verify:
+### Pre-Submission Reproducibility Checklist
 
 ```text
 [ ] Project ID exists in 03_Project_Setup
 [ ] Project master fields are complete
-[ ] Bid Status uses a controlled value
+[ ] Bid Status uses a controlled value (Draft / Submitted / Won / Lost / Pending)
 [ ] Division / Trade matches the standard trade list where applicable
 [ ] Quantity values are numeric
 [ ] Material rates are current
 [ ] Labor-hours-per-unit assumptions are reviewed
-[ ] Applied Labor Rate is being generated correctly
+[ ] Applied Labor Rate is generating accurately from 02_Assumptions
 [ ] Equipment / subcontract rates are current
-[ ] Overhead Rate is confirmed
-[ ] Contingency Rate is confirmed
-[ ] Target Markup is confirmed
-[ ] No calculation cells have been manually overwritten
-[ ] Dynamic-array spill areas are clear
+[ ] Overhead Rate, Contingency Rate, and Target Markup are confirmed
+[ ] No calculation cells in 05_Estimate_Engine have been manually overwritten
+[ ] Dynamic-array spill areas are clear (no #SPILL! errors)
 [ ] 06_Bid_Summary reflects the intended Project ID
 [ ] 07_Bid_Tracker reflects the current bid status
 [ ] 08_Dashboard reflects the latest calculation state
 ```
 
-The purpose of this checklist is not to replace estimating judgment.
-
-It is to prevent the workbook itself from becoming the source of avoidable estimating inconsistency.
-
 </details>
 
-## Other Tools in This Series
+---
 
-* **[project-time-tracking-excel-template](https://github.com/HyVoid/project-time-tracking-excel-template)** — Which projects are drifting on time cost or margin? — Analyze project labor cost allocation and profitability across active project portfolios.
-* **[Caf-audit-tool-for-efficient-reviews](https://github.com/HyVoid/Caf-audit-tool-for-efficient-reviews)** — Which operational dimension is costing the most revenue and does the financial leakage demand immediate intervention? — Convert structured cafe observations into a weighted diagnostic score financial leakage estimate and prioritized corrective action list.
-* **[Restaurant-Menu-Configuration-Modifier-Pricing-Toolkit](https://github.com/HyVoid/Restaurant-Menu-Configuration-Modifier-Pricing-Toolkit)** — Is the menu consistently priced across all modifier combinations and sizes or are there hidden pricing errors waiting to surface? — Centralize restaurant menu configuration modifier pricing rules and POS-ready menu data into one governed source of truth.
-* **[wedding-planner](https://github.com/HyVoid/wedding-planner)** — Which wedding planning tasks costs and timelines need coordination? — Coordinate vendor management task tracking and budget control across wedding planning workflows.
-* **[manufacturing-capacity-planning-template](https://github.com/HyVoid/manufacturing-capacity-planning-template)** — Is labor capacity being utilized efficiently or does the operation need different staffing or scheduling? — Transform production plans and labor data into capacity utilization labor cost allocation and staffing decisions.
-* **[cin7-excel-reporting-template](https://github.com/HyVoid/cin7-excel-reporting-template)** — What does Cin7 operating data say about business performance? — Translate Cin7 inventory and operations data into actionable business performance insights.
-* **[employee-performance-dashboard-excel](https://github.com/HyVoid/employee-performance-dashboard-excel)** — Which employees and projects are at risk of delivery failure and where should management intervene before deadlines pass? — Connect annual work planning execution tracking weighted performance evaluation and management reporting into one continuous operational workflow.
-* **[rental-property-management-excel-template](https://github.com/HyVoid/rental-property-management-excel-template)** — Which units are losing revenue through undetected vacancy and which turnovers need immediate action? — Transform booking records into live occupancy status vacancy intelligence and operational alerts across an entire rental portfolio.
-* **[workforce-planning-payroll-excel-dashboard](https://github.com/HyVoid/workforce-planning-payroll-excel-dashboard)** — Is the organization burning through annual workforce capacity faster than planned and which departments need intervention before overtime costs spiral? — Consolidate payroll spending annual contracted hours overtime ratios and workforce utilization into one cross-department capacity planning framework.
-* **[warehouse-billing-excel-template](https://github.com/HyVoid/warehouse-billing-excel-template)** — Are warehouse billing charges accurate and traceable to underlying operational records? — Calculate warehouse storage, handling, and transport charges into auditable customer billing statements.
-* **[landed-cost-calculator-excel](https://github.com/HyVoid/landed-cost-calculator-excel)** — Why does the SKU-level landed cost from my ERP differ from the freight forwarder's API, and which allocation method is causing the margin erosion? — Reconcile and benchmark landed cost calculations against a practitioner template to trace SKU-level cost allocation differences to their underlying accounting logic.
-* **[hoa-budget-accounting-spreadsheet](https://github.com/HyVoid/hoa-budget-accounting-spreadsheet)** — Are our HOA funds being allocated correctly and are we on track with our budget? — Categorize transactions and generate budget variance reports for HOA financial management.
-* **[homeowner-management-excel-template](https://github.com/HyVoid/homeowner-management-excel-template)** — What is my true total cost of homeownership, including all hidden expenses? — Calculate the total cost of homeownership by integrating mortgage, utilities, maintenance, and capital improvements.
-* **[crew-scheduling-excel-template](https://github.com/HyVoid/crew-scheduling-excel-template)** — Will my current crew be able to handle the workload when project dates shift and overlap? — Forecast crew demand and staffing gaps across a 12-month horizon to support capacity planning decisions.
-* **[Schedule-Driven-Construction-Cash-Curve-Workbook](https://github.com/HyVoid/Schedule-Driven-Construction-Cash-Curve-Workbook)** — How will my construction project's cash flow and planned progress unfold over time based on the schedule? — Convert construction schedules and bid-item registers into automated S-curves, time-phased cost forecasts, and planned progress trackers.
-* **[shop-floor-mrp-kanban-excel-system](https://github.com/HyVoid/shop-floor-mrp-kanban-excel-system)** — Will our shift-level welding schedule run without line-stop material shortages? — Calculate BOM-driven material requirements and Kanban replenishment signals from shift-level production schedules.
+## Questions, Feedback & Ongoing Product Updates
 
-## Questions, Feedback & Product Updates
+This toolkit is maintained and improved through practical estimating use and user feedback. If you use the workbook or try the browser experience, you can ask questions, suggest workflow improvements, report technical issues, or follow product updates below:
 
-This repository is part of the Theseus Workshop collection of lightweight, reusable business decision-support tools. Feedback is welcome, including questions about how to use the workbook, workflow gaps, reproducible calculation problems, and ideas for improving the tool.
+- **Questions & workflow fit:** [Open a discussion](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Ideas & workflow suggestions:** [Share an idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+- **Report a technical bug:** [Open the product issue form](https://github.com/HyVoid/commercial-plumbing-estimating/issues/new/choose) (please include the workbook/tool version, affected tab or workflow area, expected vs. actual result, and reproducible steps)
+- **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
-- **Questions and usage help:** [Open a discussion](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
-- **Ideas and workflow suggestions:** [Share an idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Product updates:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
-- **Technical bugs:** Use the **Report a bug** issue form in this repository. Please include the workbook / tool version, the relevant workflow area, expected vs. actual result, and reproducible steps.
+*Privacy reminder: Use synthetic takeoff lines and fictitious commercial assumptions only. Do not submit live tender packages, building plans, customer or site identifiers, subcontractor quotes, supplier pricing, raw workbooks, or screenshots containing confidential commercial data in public GitHub issues or discussions.*
 
+---
 
-Do not submit live tender packages, building plans, customer / site identifiers, subcontractor quotes, or supplier pricing. Use synthetic takeoff lines and fictitious commercial assumptions.
+## About Theseus Workshop
+
+**Practical industry frameworks, simplified into everyday Excel tools.**
+
+Theseus Workshop turns established business and operational logic into practical, lightweight decision tools. Our focus is to make useful analysis accessible through familiar spreadsheets, with clear workflows and without unnecessary software complexity.
+
+- **Get this tool:** [Commercial Plumbing & Mechanical Bid Estimating Workbook](https://www.theseusworkshop.com/l/sbazzz?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=commercial-hvac-plumbing-estimating)
+- **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
+
+### Companion Tools
+
+If this estimating workbook covers your preconstruction and bidding stage, these adjacent Theseus Workshop tools support downstream construction planning, field staffing, and job-cost control:
+
+- **[Schedule-Driven-Construction-Cash-Curve-Workbook](https://github.com/HyVoid/Schedule-Driven-Construction-Cash-Curve-Workbook)** — Convert construction schedules and bid-item registers into automated S-curves, time-phased cost forecasts, and planned progress trackers once a project moves into execution planning.
+- **[crew-scheduling-excel-template](https://github.com/HyVoid/crew-scheduling-excel-template)** — Forecast field crew demand and staffing gaps across a 12-month horizon when awarded project dates shift and overlap.
+- **[project-time-tracking-excel-template](https://github.com/HyVoid/project-time-tracking-excel-template)** — Track actual project labor cost allocation, time drift, and margin performance across active project portfolios.
+- **[workforce-planning-payroll-excel-dashboard](https://github.com/HyVoid/workforce-planning-payroll-excel-dashboard)** — Consolidate payroll spending, contracted hours, overtime ratios, and workforce utilization across departments.
+
+---
 
 ## Privacy & Data Handling Notice
 
-Please use synthetic or adequately de-identified examples when reporting an issue. Do not publish raw workbooks, customer / supplier / employee / tenant / property / investor / production / payroll / transaction records, confidential commercial data, credentials, or screenshots containing sensitive information in public GitHub issues or discussions.
+When reporting issues or testing workflows publicly, use synthetic or thoroughly de-identified data only. Do not publish raw workbooks, client/supplier/subcontractor records, confidential pricing, credentials, or screenshots containing sensitive project details.
 
-For browser-based tools, do not infer data storage, transmission, or retention behavior from the user interface alone. Review the current implementation and applicable data-handling notes before testing with real business data. When uncertain, use synthetic data only.
+For the browser-based trial experience, do not infer data storage, transmission, or retention behavior from the user interface alone. Review the current implementation and applicable data-handling notes before testing with real business data; when uncertain, use synthetic data only.
 
 ## License
 
-This project is released under the **Apache License 2.0**.
+The documentation, source files, and repository assets in this GitHub repository are released under the **Apache License 2.0**. Use, modification, distribution, and derivative works of repository contents are permitted subject to the terms and conditions of the [LICENSE](LICENSE) file.
 
-Use, modification, distribution, and derivative works are permitted subject to the terms and conditions of the Apache License 2.0.
+The separately distributed commercial Excel workbook package obtained through Theseus Workshop is governed by the applicable product purchase and usage terms shown on the product page.
 
-See the `LICENSE` file for the complete license text.
+---
 
+## Stay Connected with Theseus Workshop
+
+This workbook is part of a wider collection of practical tools for recurring business decisions. **Theseus Workshop** turns established business and industry logic into straightforward Excel tools that everyday operators can use—without unnecessary software complexity.
+
+If you would like to hear about new tools, practical workflow ideas, and updates from our work, you are welcome to follow along *(completely optional)*:
+
+1. **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
+2. **Read the Journal:** [learn the magic here](https://blog.theseusworkshop.com/)
+3. **subscribe to our latest updates:** [let's see what's cool next](https://theseusworkshop.com/subscribe)
+
+Thank you again for being part of **Theseus Workshop**. We hope this workbook makes your bid estimating and project tracking clearer, smoother, and more rewarding.
